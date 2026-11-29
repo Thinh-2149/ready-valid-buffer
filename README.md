@@ -1,6 +1,6 @@
-# Ready/Valid Elastic Buffer in SystemVerilog
+# Ready/Valid Elastic Buffer
 
-[Open the interactive lab](https://thinh-2149.github.io/systemverilog-ready-valid-buffer/)
+[Open the interactive lab](https://thinh-2149.github.io/ready-valid-buffer/)
 
 The one-entry register accepts when in_valid and in_ready are high. It releases data when out_valid and out_ready are high. Both transfers may happen on the same edge. A stalled output retains its valid byte.
 
@@ -47,4 +47,4 @@ yosys -p 'read_verilog -sv rtl.sv; synth -top circuit; check -assert; stat'
 node build.cjs
 ```
 
-Open `dist/index.html` to see the lab with recorded samples. For the standalone model, open `lab.html` directly. The `verification` artifact includes `trace.vcd`, `trace.tsv`, `vectors.hex`, and `synthesis.txt`. [View the verification run](https://github.com/Thinh-2149/systemverilog-ready-valid-buffer/actions/runs/46258970023).
+Open `dist/index.html` to see the lab with recorded samples. For the standalone model, open `lab.html` directly. The `verification` artifact includes `trace.vcd`, `trace.tsv`, `vectors.hex`, and `synthesis.txt`. [View the verification run](https://github.com/Thinh-2149/ready-valid-buffer/actions/runs/46258970023).
